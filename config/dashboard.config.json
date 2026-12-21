@@ -62,8 +62,8 @@
     }
   },
   "world": {
-    "homeCurrency": "USD",
-    "currencies": ["EUR", "CNY", "JPY", "GBP", "SGD", "AUD"]
+    "homeCurrency": "CNY",
+    "currencies": ["EUR", "USD", "JPY", "GBP", "SGD", "AUD"]
   },
   "cities": [
     {
