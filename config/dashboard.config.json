@@ -67,12 +67,12 @@
   },
   "cities": [
     {
-      "id": "sunnyvale",
-      "name": "Sunnyvale",
-      "region": "CA",
-      "lat": 37.3688,
-      "lon": -122.0363,
-      "timezone": "America/Los_Angeles"
+      "id": "Beijing",
+      "name": "Beijing",
+      "region": "CV",
+      "lat": 39.9075,
+      "lon": 116.3972,
+      "timezone": "Asia/Shanghai"
     },
     {
       "id": "los-angeles",
