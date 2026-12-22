@@ -1,5 +1,5 @@
 {
-  "units": "°C",
+  "units": "C",
   "timeFormat": "24h",
   "idleResetSeconds": 60,
   "nightMode": {
