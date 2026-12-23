@@ -43,8 +43,8 @@ type NewsItem struct {
 }
 
 type NewsFeed struct {
-	Name  string     `json:"name"`
-	URL   string     `json:"url"`
+	Name  string     `json:"Hacker News"`
+	URL   string     `json:"https://news.ycombinator.com/rss"`
 	Items []NewsItem `json:"items"`
 	Error string     `json:"error,omitempty"`
 }
