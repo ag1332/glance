@@ -30,8 +30,8 @@ import (
 // the build.
 
 type NewsFeedConfig struct {
-	Name string `json:"name"`
-	URL  string `json:"url"`
+	Name string `json:"人民网 时政"`
+	URL  string `json:"people.com.cn/rss/politics.xml"`
 }
 
 type NewsItem struct {
