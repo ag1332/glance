@@ -70,8 +70,8 @@
       "id": "Beijing",
       "name": "Beijing",
       "region": "CV",
-      "lat": 39.9075,
-      "lon": 116.3972,
+      "lat": 39.916668,
+      "lon": 116.383331,
       "timezone": "Asia/Shanghai"
     },
     {
@@ -91,12 +91,12 @@
       "timezone": "America/New_York"
     },
     {
-      "id": "shanghai",
-      "name": "Shanghai",
-      "region": "CN",
-      "lat": 31.2304,
-      "lon": 121.4737,
-      "timezone": "Asia/Shanghai"
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "region": "IN",
+      "lat": 17.387140,
+      "lon": 78.491684,
+      "timezone": "Asia/Kolkata"
     },
     {
       "id": "tokyo",
