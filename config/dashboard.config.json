@@ -99,12 +99,12 @@
       "timezone": "Asia/Kolkata"
     },
     {
-      "id": "tokyo",
-      "name": "Tokyo",
-      "region": "JP",
-      "lat": 35.6762,
-      "lon": 139.6503,
-      "timezone": "Asia/Tokyo"
+      "id": "huizhou",
+      "name": "Huizhou",
+      "region": "CN",
+      "lat": 23.1118,
+      "lon": 114.4162,
+      "timezone": "Asia/Shanghai"
     },
     {
       "id": "london",
