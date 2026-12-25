@@ -75,12 +75,12 @@
       "timezone": "Asia/Shanghai"
     },
     {
-      "id": "los-angeles",
-      "name": "Los Angeles",
-      "region": "CA",
-      "lat": 34.0522,
-      "lon": -118.2437,
-      "timezone": "America/Los_Angeles"
+      "id": "Ürümqi",
+      "name": "Ürümqi",
+      "region": "CN",
+      "lat": 43.825592,
+      "lon": 87.616852,
+      "timezone": "Asia/Shanghai"
     },
     {
       "id": "new-york",
